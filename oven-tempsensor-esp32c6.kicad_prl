@@ -1,7 +1,7 @@
 {
   "board": {
-    "active_layer": 17,
-    "active_layer_preset": "Back Layers",
+    "active_layer": 0,
+    "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
@@ -49,7 +49,7 @@
       "drc_warnings",
       "shapes"
     ],
-    "visible_layers": "00000000_00000000_00000002_2200888c",
+    "visible_layers": "00000000_00000000_00000008_a2002263",
     "zone_display_mode": 0
   },
   "git": {
@@ -104,7 +104,7 @@
       103,
       103,
       103,
-      103
+      0
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

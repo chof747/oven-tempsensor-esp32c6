@@ -955,6 +955,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 99.06) (xy 104.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b58fc39-5907-47ea-b936-95a19ee0fe05")
+	)
+	(wire
+		(pts
 			(xy 116.84 87.63) (xy 119.38 87.63)
 		)
 		(stroke
@@ -965,6 +975,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 99.06) (xy 54.61 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15e225e5-0ede-48f5-b39b-e966e0dc7c33")
+	)
+	(wire
+		(pts
 			(xy 54.61 86.36) (xy 54.61 87.63)
 		)
 		(stroke
@@ -972,6 +992,16 @@
 			(type default)
 		)
 		(uuid "19870a75-fdfd-42b0-805c-bfd3e6bdc3f0")
+	)
+	(wire
+		(pts
+			(xy 54.61 87.63) (xy 54.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "284c2e9d-db0d-41bd-9742-d1b3928e7693")
 	)
 	(wire
 		(pts
@@ -1205,6 +1235,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 87.63) (xy 104.14 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f696d152-a501-4453-bf2b-a8cd752a677f")
+	)
+	(wire
+		(pts
 			(xy 149.86 87.63) (xy 154.94 87.63)
 		)
 		(stroke
@@ -1213,7 +1253,7 @@
 		)
 		(uuid "fc29b75a-aa66-44b8-a158-16718af4b185")
 	)
-	(hierarchical_label "PERIPHERAL_RESET"
+	(hierarchical_label "PERIPHERAL_SCU"
 		(shape output)
 		(at 149.86 87.63 180)
 		(effects
@@ -1267,6 +1307,170 @@
 			(justify left)
 		)
 		(uuid "a295d09b-8306-480f-b9cf-d1b4f32e32ad")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 104.14 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1edf4f94-b7c4-471e-8133-d95ce5ac4640")
+		(property "Reference" "C3"
+			(at 107.95 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 107.95 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 105.1052 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 104.14 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6f041eea-1ce7-4fb0-85e4-0e6b487b7a7c")
+		)
+		(pin "1"
+			(uuid "9886a7fe-e2f5-4b63-bbfa-02b12456a83a")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 54.61 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2293532b-20c6-4ae0-8b65-8e3f10430325")
+		(property "Reference" "C4"
+			(at 58.42 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 58.42 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 55.5752 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 54.61 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6364902-1faf-4475-a277-c75661814cb1")
+		)
+		(pin "2"
+			(uuid "4b0bc096-c715-49b9-a95d-1a37c6d6eeb0")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -1597,6 +1801,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 104.14 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6439800f-6990-4e81-bb3b-9003c0d9bd8b")
+		(property "Reference" "#PWR016"
+			(at 104.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3fbf2a3-637c-4e3b-aaa2-a8743b27f6fa")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 104.14 77.47 0)
 		(unit 1)
@@ -1669,6 +1951,84 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b124e18-783a-441e-9a30-a9f7b267e423")
+		(property "Reference" "#PWR017"
+			(at 54.61 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 54.61 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 54.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "474a9883-be6e-45e0-865a-cd84d9e4dafe")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -1985,88 +2345,6 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 154.94 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "af797762-d3b1-4c20-9170-d7fe5c89847f")
-		(property "Reference" "C1"
-			(at 158.75 93.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "C"
-			(at 158.75 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 155.9052 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.94 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "794055db-6aab-4468-9085-05776a5cd058")
-		)
-		(pin "1"
-			(uuid "d4fd9987-0d14-4e05-8f49-998ecfda0272")
-		)
-		(instances
-			(project "oven-tempsensor-esp32c6"
-				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
-					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -2619,6 +2897,88 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 154.94 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f91c6e3f-0adf-43d6-9ea0-6cf4be017a63")
+		(property "Reference" "C1"
+			(at 158.75 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 158.75 96.5199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 155.9052 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 154.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "617dcdfd-a4d6-4834-9c5c-d9145b1c9d4b")
+		)
+		(pin "1"
+			(uuid "2852ee77-f837-429d-b244-4db940318379")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523/4488bf4f-ed65-4610-b989-2f9b4eb2ae5f"
+					(reference "C1")
 					(unit 1)
 				)
 			)

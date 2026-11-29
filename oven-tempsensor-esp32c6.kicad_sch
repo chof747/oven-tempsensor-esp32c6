@@ -700,6 +700,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x03"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x03"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_1_1"
+				(rectangle
+					(start -1.27 3.81)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1102,6 +1289,12 @@
 		(uuid "17668b35-c884-4d73-9911-cf38309247d2")
 	)
 	(junction
+		(at 129.54 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d505960-96f7-48f8-96ef-49c86e62988f")
+	)
+	(junction
 		(at 86.36 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1120,10 +1313,28 @@
 		(uuid "72f7502c-f714-44c7-860e-eaa5f461eb42")
 	)
 	(junction
+		(at 129.54 138.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d63bc88-b365-42cb-943a-459ea64fb971")
+	)
+	(junction
+		(at 97.79 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afdd7307-c602-4356-8e18-4b6e0a309fca")
+	)
+	(junction
 		(at 83.82 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e4aa6b28-57fa-41a0-a6f5-8ddf144638fe")
+	)
+	(junction
+		(at 97.79 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e98e3899-e326-4d07-a0ba-b564641e87fb")
 	)
 	(no_connect
 		(at 72.39 52.07)
@@ -1134,6 +1345,10 @@
 		(uuid "1582e41d-5d15-4ecc-9b10-55aae3803b0e")
 	)
 	(no_connect
+		(at 80.01 52.07)
+		(uuid "1ed465dd-a1ab-4ca5-afd8-207addfbfb15")
+	)
+	(no_connect
 		(at 64.77 63.5)
 		(uuid "3e2b9bc7-3d80-4e7b-a6d9-694d5f50b1c3")
 	)
@@ -1142,16 +1357,8 @@
 		(uuid "436710a9-8d7b-47f5-a674-5c2e75f62175")
 	)
 	(no_connect
-		(at 64.77 86.36)
-		(uuid "602ba43c-031d-47d1-8eba-d9efa697138b")
-	)
-	(no_connect
 		(at 110.49 63.5)
 		(uuid "770a626b-312e-44a0-838d-29d9d4b807cf")
-	)
-	(no_connect
-		(at 64.77 74.93)
-		(uuid "79f7f72d-299a-4b11-889c-5399888124c4")
 	)
 	(no_connect
 		(at 76.2 52.07)
@@ -1161,9 +1368,15 @@
 		(at 91.44 52.07)
 		(uuid "9775de72-445d-4361-9b0b-313fc0642974")
 	)
-	(no_connect
-		(at 64.77 71.12)
-		(uuid "9c5ed1ff-1481-454d-8db2-f43acea76acc")
+	(wire
+		(pts
+			(xy 102.87 129.54) (xy 102.87 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "039a2315-87de-4cfc-ae8c-9550c32641b2")
 	)
 	(wire
 		(pts
@@ -1194,6 +1407,16 @@
 			(type default)
 		)
 		(uuid "0b6f0728-58db-4805-b1a7-843ddbdf0ab5")
+	)
+	(wire
+		(pts
+			(xy 134.62 140.97) (xy 129.54 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d6a3abf-7ee1-4877-bc8f-01b3b0bb04d3")
 	)
 	(wire
 		(pts
@@ -1237,6 +1460,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 74.93) (xy 64.77 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a2dd914-8072-4ee8-b01a-19f9306ade15")
+	)
+	(wire
+		(pts
 			(xy 171.45 80.01) (xy 179.07 80.01)
 		)
 		(stroke
@@ -1247,6 +1480,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 130.81) (xy 134.62 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3107da68-449b-492d-bc28-f78772da813b")
+	)
+	(wire
+		(pts
 			(xy 156.21 80.01) (xy 171.45 80.01)
 		)
 		(stroke
@@ -1254,6 +1497,26 @@
 			(type default)
 		)
 		(uuid "36340f4e-f029-4edb-889e-f9a6ba44aeee")
+	)
+	(wire
+		(pts
+			(xy 57.15 71.12) (xy 64.77 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b3cb3a8-e4d8-4438-8180-854c5ec5c216")
+	)
+	(wire
+		(pts
+			(xy 95.25 139.7) (xy 97.79 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42835993-edd8-4efd-ac04-7335e2c1cb85")
 	)
 	(wire
 		(pts
@@ -1274,6 +1537,16 @@
 			(type default)
 		)
 		(uuid "47d28b48-d146-4c79-8797-09efe292bc66")
+	)
+	(wire
+		(pts
+			(xy 97.79 142.24) (xy 97.79 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54235d1a-bac9-47aa-b08c-0419db80f667")
 	)
 	(wire
 		(pts
@@ -1327,13 +1600,23 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 46.99) (xy 80.01 52.07)
+			(xy 97.79 129.54) (xy 102.87 129.54)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "68906d14-b1fd-4754-a6eb-89aade1a278f")
+		(uuid "602ed8e9-6d81-4e0d-a765-acb6640f7192")
+	)
+	(wire
+		(pts
+			(xy 102.87 142.24) (xy 97.79 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6540e2ce-8f15-4880-bbe4-09f143087438")
 	)
 	(wire
 		(pts
@@ -1364,6 +1647,16 @@
 			(type default)
 		)
 		(uuid "7592604f-6ddf-48a3-9e35-27905dcf42f7")
+	)
+	(wire
+		(pts
+			(xy 97.79 138.43) (xy 97.79 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78f111fe-acc2-4bb8-a26a-7c192e186fdf")
 	)
 	(wire
 		(pts
@@ -1447,16 +1740,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 46.99) (xy 80.01 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9765a288-56dd-413c-8198-822d86f60d6d")
-	)
-	(wire
-		(pts
 			(xy 175.26 38.1) (xy 179.07 38.1)
 		)
 		(stroke
@@ -1507,6 +1790,36 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 140.97) (xy 129.54 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a24f130f-71ca-48b8-895d-d294b7c94e01")
+	)
+	(wire
+		(pts
+			(xy 57.15 86.36) (xy 64.77 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b74d8ad5-d04f-445a-858d-65f877109ef6")
+	)
+	(wire
+		(pts
+			(xy 125.73 138.43) (xy 129.54 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfb48b18-bd75-4458-ad03-d9d3ba7c09e2")
+	)
+	(wire
+		(pts
 			(xy 175.26 35.56) (xy 179.07 35.56)
 		)
 		(stroke
@@ -1527,6 +1840,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 130.81) (xy 134.62 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd34addb-0940-4c3e-90be-b123d69f1cdb")
+	)
+	(wire
+		(pts
 			(xy 41.91 67.31) (xy 41.91 116.84)
 		)
 		(stroke
@@ -1537,6 +1860,26 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 139.7) (xy 102.87 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2d1f701-824e-44df-b5bd-7ae372452ad4")
+	)
+	(wire
+		(pts
+			(xy 129.54 138.43) (xy 134.62 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8d11c93-b413-4321-b516-08d31f1f3ddc")
+	)
+	(wire
+		(pts
 			(xy 172.72 85.09) (xy 179.07 85.09)
 		)
 		(stroke
@@ -1544,6 +1887,16 @@
 			(type default)
 		)
 		(uuid "db4da906-ee9a-4e11-a502-71f40ea028c2")
+	)
+	(wire
+		(pts
+			(xy 97.79 129.54) (xy 97.79 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26ad204-7105-499a-aaa9-c17431e5f9d5")
 	)
 	(wire
 		(pts
@@ -1575,16 +1928,6 @@
 		)
 		(uuid "f899852a-76ca-49a8-be7f-fbe28b107aa0")
 	)
-	(label "EN_RESET"
-		(at 175.26 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "05da5a16-28ee-416b-bc8a-b392a9db204d")
-	)
 	(label "BAT_SENSE"
 		(at 41.91 67.31 0)
 		(effects
@@ -1604,6 +1947,16 @@
 			(justify right bottom)
 		)
 		(uuid "203a7efc-4433-49f8-9bf3-d762b5a2b059")
+	)
+	(label "D3_IO2"
+		(at 57.15 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "40803c98-67ee-4f0f-bb42-542d01975cb9")
 	)
 	(label "D4_SDA"
 		(at 175.26 35.56 180)
@@ -1635,6 +1988,16 @@
 		)
 		(uuid "5c8c7291-38a5-4e30-9d21-9d87955dd362")
 	)
+	(label "D2_IO1"
+		(at 95.25 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "61acf733-2f39-4b5e-8c6d-a0b161ef95a1")
+	)
 	(label "D5_SCL"
 		(at 57.15 82.55 180)
 		(effects
@@ -1655,6 +2018,16 @@
 		)
 		(uuid "7e89bdc3-c18f-4a27-9abc-7580e3d2ec3d")
 	)
+	(label "D6_SCU"
+		(at 175.26 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "854ec321-adf1-4405-b6f3-7b6ebbc8a287")
+	)
 	(label "D8_SCD"
 		(at 115.57 82.55 0)
 		(effects
@@ -1674,6 +2047,26 @@
 			(justify right bottom)
 		)
 		(uuid "8985bf65-39d4-4f9d-9312-886c504e0386")
+	)
+	(label "D2_IO1"
+		(at 57.15 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ff80ddd-1021-4432-b942-3c77f4199aeb")
+	)
+	(label "D3_IO2"
+		(at 125.73 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "989ad05f-b3de-47d4-8f6c-2f68cbde55a2")
 	)
 	(label "D7_MOD"
 		(at 175.26 41.91 180)
@@ -1705,16 +2098,6 @@
 		)
 		(uuid "b14ec64d-1e1a-476c-9a05-7f8e9525f5f8")
 	)
-	(label "EN_RESET"
-		(at 76.2 46.99 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c7cd487b-b11d-4966-aa0a-eead2d565243")
-	)
 	(label "D5_SCL"
 		(at 175.26 38.1 180)
 		(effects
@@ -1734,6 +2117,16 @@
 			(justify left bottom)
 		)
 		(uuid "e6c5ae36-00c1-4c2a-857e-2599e431096f")
+	)
+	(label "D6_SCU"
+		(at 57.15 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fd971404-069f-4a87-a70d-e9e3fa913570")
 	)
 	(label "D10_ADC1DRV"
 		(at 171.45 87.63 180)
@@ -2160,6 +2553,251 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 139.7 138.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25c8d611-541d-466b-b6d7-e759efb7107e")
+		(property "Reference" "J6"
+			(at 142.24 137.1599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IO2"
+			(at 142.24 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 139.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 139.7 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5363a6ed-fb87-4ffd-9df8-e17e1ee3009a")
+		)
+		(pin "2"
+			(uuid "7ee69eb2-3b96-4c2e-bdc2-7d8bfadf6b4f")
+		)
+		(pin "3"
+			(uuid "bb821191-29e3-4744-9164-098c3e3cc425")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "347365a8-8fae-4a7b-99b9-33d538e81f0d")
+		(property "Reference" "#PWR023"
+			(at 129.54 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 129.54 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 129.54 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c68df7c8-87bf-4390-b65c-3affe189a269")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 97.79 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5a4ebc35-839e-4e15-9fc6-ff0b0ef3922c")
+		(property "Reference" "R8"
+			(at 100.33 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 100.33 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 96.012 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 97.79 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a80ee090-228c-40d8-b7b8-5c3da5165679")
+		)
+		(pin "1"
+			(uuid "02fb5ac7-c3ef-4407-a7e1-21ada4a87f63")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 161.29 63.5 0)
 		(unit 1)
@@ -2392,6 +3030,84 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d0941f1-d2df-419e-b53d-b08d0f549b55")
+		(property "Reference" "#PWR024"
+			(at 97.79 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 97.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df7c2c4b-748b-4a48-84fd-9e23f98b1b16")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -2706,6 +3422,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 107.95 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c581348a-9ccd-4c8a-95d8-042e1f6a9c83")
+		(property "Reference" "J5"
+			(at 110.49 138.4299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IO1"
+			(at 110.49 140.9699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 107.95 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 107.95 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 107.95 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b84b0f3b-cb43-47bc-9d9f-a1decf436932")
+		)
+		(pin "3"
+			(uuid "49a8d2fe-fc45-4fef-99f7-19fe88d5cf7b")
+		)
+		(pin "2"
+			(uuid "f1104fab-f7bb-42c7-852a-62d71034050f")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 88.9 107.95 0)
 		(unit 1)
@@ -2865,6 +3666,244 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 97.79 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb77fd7f-0db7-412f-902c-f97c04af63fa")
+		(property "Reference" "#PWR019"
+			(at 97.79 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 97.79 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 97.79 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "17ffaf88-e09f-45ee-8976-7ad5ba03e864")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6e1c7a1-7b7b-4b86-9005-fdda118b0e18")
+		(property "Reference" "R9"
+			(at 132.08 133.3499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 132.08 135.8899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 127.762 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "50933796-9907-4c1d-84ce-5b6e2d62a6bc")
+		)
+		(pin "1"
+			(uuid "1f3be73d-1bc3-4616-9e43-41f3b61d684a")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 129.54 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff169473-a88f-4575-b8a5-f32e3d28e825")
+		(property "Reference" "#PWR020"
+			(at 129.54 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 129.54 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 129.54 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "986caa57-2fe2-4518-91ae-0046ee0569eb")
+		)
+		(instances
+			(project "oven-tempsensor-esp32c6"
+				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 179.07 74.93)
 		(size 19.05 15.24)
@@ -3019,7 +4058,7 @@
 				(justify left)
 			)
 		)
-		(pin "PERIPHERAL_RESET" output
+		(pin "PERIPHERAL_SCU" output
 			(at 179.07 46.99 180)
 			(uuid "97c5b93e-022b-47f5-97a2-62d363aa5a6c")
 			(effects
