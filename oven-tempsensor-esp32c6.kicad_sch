@@ -339,7 +339,7 @@
 				(pin passive line
 					(at -7.62 19.05 270)
 					(length 2.54)
-					(name "MTDI"
+					(name "MTDO"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -357,7 +357,7 @@
 				(pin passive line
 					(at -3.81 19.05 270)
 					(length 2.54)
-					(name "MTDO"
+					(name "MTDI"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -375,7 +375,7 @@
 				(pin passive line
 					(at 0 19.05 270)
 					(length 2.54)
-					(name "EN"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -393,7 +393,7 @@
 				(pin passive line
 					(at 3.81 19.05 270)
 					(length 2.54)
-					(name "GND"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -411,7 +411,7 @@
 				(pin passive line
 					(at 7.62 19.05 270)
 					(length 2.54)
-					(name "MTMS"
+					(name "MTCK"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -429,7 +429,7 @@
 				(pin passive line
 					(at 11.43 19.05 270)
 					(length 2.54)
-					(name "MTCK"
+					(name "MTMS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -447,7 +447,7 @@
 				(pin passive line
 					(at 15.24 19.05 270)
 					(length 2.54)
-					(name "BOOT"
+					(name "3V3_OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -465,7 +465,7 @@
 				(pin passive line
 					(at 19.05 19.05 270)
 					(length 2.54)
-					(name "3V3_OUT"
+					(name "BOOT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1361,12 +1361,20 @@
 		(uuid "770a626b-312e-44a0-838d-29d9d4b807cf")
 	)
 	(no_connect
+		(at 99.06 52.07)
+		(uuid "843a89b7-4413-4731-a475-ea37cf65116b")
+	)
+	(no_connect
 		(at 76.2 52.07)
 		(uuid "877d46cc-da6e-480a-8740-bbe115fd1959")
 	)
 	(no_connect
 		(at 91.44 52.07)
 		(uuid "9775de72-445d-4361-9b0b-313fc0642974")
+	)
+	(no_connect
+		(at 83.82 52.07)
+		(uuid "fe9f1b54-3d3b-4dcd-b095-ff9fcf1b2d3b")
 	)
 	(wire
 		(pts
@@ -1447,16 +1455,6 @@
 			(type default)
 		)
 		(uuid "1c711789-4178-4016-9a44-b3cf3a4a49fa")
-	)
-	(wire
-		(pts
-			(xy 83.82 46.99) (xy 83.82 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29892747-a015-471b-8641-86b59979e7e8")
 	)
 	(wire
 		(pts
@@ -1767,16 +1765,6 @@
 			(type default)
 		)
 		(uuid "9b20f727-574f-4175-8019-b7e44bfddc50")
-	)
-	(wire
-		(pts
-			(xy 99.06 46.99) (xy 99.06 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9dcc10fc-7fcd-4520-8113-82f5067083d4")
 	)
 	(wire
 		(pts
@@ -2391,84 +2379,6 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
 					(reference "R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 83.82 46.99 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "142ddb01-fd3b-4a4d-a73e-f476f2b8611f")
-		(property "Reference" "#PWR012"
-			(at 83.82 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 83.82 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 83.82 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fdbfb735-6afa-4ccc-9679-56979aceb8c0")
-		)
-		(instances
-			(project "oven-tempsensor-esp32c6"
-				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -3583,84 +3493,6 @@
 			(project "oven-tempsensor-esp32c6"
 				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 99.06 46.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e5a7a9e6-0c21-43a2-98de-b72b3969e6b6")
-		(property "Reference" "#PWR010"
-			(at 99.06 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 99.06 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 99.06 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f986061c-a396-4743-b7e2-f3d71b6bc933")
-		)
-		(instances
-			(project "oven-tempsensor-esp32c6"
-				(path "/e8426e51-e5a9-4642-8277-6d3f50e0e523"
-					(reference "#PWR010")
 					(unit 1)
 				)
 			)
